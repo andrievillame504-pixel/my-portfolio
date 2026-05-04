@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>About - starboy_drie.dev</title>
+    <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+
+<!-- PARTICLES -->
+<div class="particles"></div>
+
+<!-- SATURN CENTERPIECE -->
+<div class="saturn-wrapper">
+    <div class="saturn-orbit">
+        <div class="saturn-system">
+            <div class="ring-back"></div>
+            <div class="planet"></div>
+            <div class="ring-front"></div>
+        </div>
+    </div>
+</div>
+
+<!-- NAVIGATION -->
+<nav>
+    <div class="logo">starboy_drie.dev</div>
+    <ul>
+        <li><a href="index1.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- ABOUT ME SECTION -->
+<section class="about-info">
+    <div class="about-text-card">
+        <h2>About Me</h2>
+        <p>
+            Hello! I'm Einan, a passionate web developer with a love for creating digital experiences that make a difference. I specialize in building responsive, user-friendly websites and applications that combine beautiful design with powerful functionality. With a strong foundation in both front-end and back-end development, I enjoy bringing ideas to life in the browser. I'm always eager to learn new technologies and take on challenging projects that push my skills forward.
+        </p>
+    </div>
+</section>
+
+<!-- SKILLS SECTION -->
+<section class="skills">
+    <h2>Skills & Technologies</h2>
+    <div class="card-container">
+        <div class="card">
+            <h3>FRONTEND</h3>
+            <p>HTML, CSS, Python, PHP</p>
+        </div>
+        <div class="card">
+            <h3>BACKEND</h3>
+            <p>PHP, MySQL, Supabase, Server-side Development and database management</p>
+        </div>
+        <div class="card">
+            <h3>TOOLS</h3>
+            <p>Git, GitHub, VS Code, Development Tools,and version control systems</p>
+        </div>
+    </div>
+</section>
+
+<!-- PROJECTS SECTION -->
+<section class="projects">
+  <div class="projects-overlay"></div>
+  <h2>Featured Projects</h2>
+  <div class="project-container">
+
+    <div class="project-card">
+      <div class="glow-circle"></div>
+      <div class="project-front">
+        <h3>E-Commerce Platform</h3>
+        <p>A full-stack e-commerce website with cart and payments.</p>
+      </div>
+      <div class="project-back">
+        <h4>Technologies Used</h4>
+        <div class="tech-tags">
+          <span class="tag orange">JavaScript</span>
+          <span class="tag red">HTML5</span>
+          <span class="tag blue">CSS3</span>
+          <span class="tag cyan">MySQL</span>
+          <span class="tag orange-light">Animations</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="glow-circle"></div>
+      <div class="project-front">
+        <h3>Task Management App</h3>
+        <p>A responsive productivity app for managing tasks.</p>
+      </div>
+      <div class="project-back">
+        <h4>Technologies Used</h4>
+        <div class="tech-tags">
+          <span class="tag orange">JavaScript</span>
+          <span class="tag red">HTML5</span>
+          <span class="tag blue">CSS3</span>
+          <span class="tag brown">Interactive</span>
+          <span class="tag orange-light">Animations</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="glow-circle"></div>
+      <div class="project-front">
+        <h3>Portfolio Website</h3>
+        <p>A modern personal website with animations and effects.</p>
+      </div>
+      <div class="project-back">
+        <h4>Technologies Used</h4>
+        <div class="tech-tags">
+          <span class="tag orange">JavaScript</span>
+          <span class="tag red">HTML5</span>
+          <span class="tag blue">CSS3</span>
+          <span class="tag gold">Particle Effects</span>
+          <span class="tag orange-light">Animations</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+
+<!-- PARTICLES SCRIPT -->
+<script>
+    const particles = document.querySelector('.particles');
+    for (let i = 0; i < 50; i++) {
+        let span = document.createElement('span');
+        span.style.left = Math.random() * 100 + "vw";
+        span.style.animationDuration = (5 + Math.random() * 5) + "s";
+        span.style.opacity = Math.random();
+        particles.appendChild(span);
+    }
+</script>
+
+</body>
+</html>
+<footer class="footer">
+    <p>© 2026 Einan Andrie V. Mamenting. All rights reserved.</p>
+</footer>

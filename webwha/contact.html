@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact - starboy_drie.dev</title>
+    <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+
+<!-- PARTICLES -->
+<div class="particles"></div>
+<!-- SATURN CENTERPIECE -->
+<div class="saturn-wrapper">
+    <div class="saturn-orbit">
+        <div class="saturn-system">
+            <div class="ring-back"></div>
+            <div class="planet"></div>
+            <div class="ring-front"></div>
+        </div>
+    </div>
+</div>
+<!-- NAVIGATION -->
+<nav>
+    <div class="logo">starboy_drie.dev</div>
+    <ul>
+        <li><a href="index1.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- CONTACT INFO -->
+<section class="contact-info">
+    <h2>Contact Me</h2>
+    <div class="contact-cards">
+        <div class="contact-card">
+            <h3>Email</h3>
+            <p>starboydrie@gmail.com</p>
+        </div>
+        <div class="contact-card">
+            <h3>Facebook</h3>
+            <p><a href="https://www.facebook.com/einan.andrie.villame.mamenting" target="_blank">Einan Andrie V. Mamenting</a></p>
+        </div>
+        <div class="contact-card">
+            <h3>Instagram</h3>
+            <p><a href="https://www.instagram.com/driemnqz?igsh=MW8zMWk2bXd3ZnZ5MA==" target="_blank">@driemnqz</a></p>
+        </div>
+        <div class="contact-card">
+            <h3>Phone</h3>
+            <p>+63 912 703 5347</p>
+        </div>
+    </div>
+</section>
+
+<!-- PARTICLES SCRIPT -->
+<script>
+    const particles = document.querySelector('.particles');
+    for (let i = 0; i < 50; i++) {
+        let span = document.createElement('span');
+        span.style.left = Math.random() * 100 + "vw";
+        span.style.animationDuration = (5 + Math.random() * 5) + "s";
+        span.style.opacity = Math.random();
+        particles.appendChild(span);
+    }
+</script>
+
+</body>
+</html>
